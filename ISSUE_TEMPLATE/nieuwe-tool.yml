@@ -1,0 +1,56 @@
+name: Nieuwe tool aanmelden
+description: Je bouwt (of bouwde) iets voor Mozaiek en wilt het in de org zetten.
+title: "Nieuwe tool: "
+body:
+  - type: input
+    id: naam
+    attributes:
+      label: Naam van de tool
+    validations:
+      required: true
+  - type: textarea
+    id: wat
+    attributes:
+      label: Wat doet het, en voor wie?
+      description: Eén of twee zinnen.
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: Welk team of welke bediening gebruikt het, en wie is daar het contact?
+    validations:
+      required: true
+  - type: input
+    id: bouwers
+    attributes:
+      label: Wie bouwen eraan? (GitHub-namen)
+      description: Minstens twee mensen moeten toegang krijgen.
+    validations:
+      required: true
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Waar staat de code nu?
+      options:
+        - Nog nergens, graag een nieuwe repo
+        - Op mijn eigen GitHub-account, ik draag hem over
+        - Ergens anders
+    validations:
+      required: true
+  - type: input
+    id: hosting
+    attributes:
+      label: Waar draait het (of gaat het draaien)?
+      placeholder: Bijv. Cloudflare Pages op mijn account, of nog niet live
+  - type: dropdown
+    id: gegevens
+    attributes:
+      label: Verwerkt de tool persoonsgegevens?
+      description: Namen, e-mailadressen, gebedsverzoeken, aanmeldingen en dergelijke.
+      options:
+        - Nee
+        - Ja
+        - Weet ik niet
+    validations:
+      required: true

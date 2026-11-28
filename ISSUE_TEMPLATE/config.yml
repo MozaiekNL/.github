@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Handleiding voor bouwers
+    url: https://github.com/MozaiekNL/.github/blob/main/CONTRIBUTING.md
+    about: Lees eerst de afspraken.
