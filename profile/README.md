@@ -7,6 +7,7 @@ Tools die vrijwilligers bouwen voor [Mozaiek](https://mozaiek.nl). Alles wat hie
 | Tool | Wat het doet | Status | Contact |
 |------|--------------|--------|---------|
 | [Grow](https://github.com/MozaiekNL/Grow) | Keuzehulp en overzicht van groeimogelijkheden voor Mozaiek0318 | In ontwikkeling | zie README |
+| [DNA-video's](https://github.com/MozaiekNL/dna-videos) | Zes video's over het DNA van Mozaiek0318, met prikbord en kijkcijfers | In ontwikkeling | zie README |
 
 Nieuwe tool? Voeg een regel toe zodra de repo in deze org staat.
 
