@@ -26,6 +26,8 @@ Gebruik bij voorkeur je Mozaiek-e-mailadres voor GitHub, of voeg het toe aan je 
 
 Daar is nog geen centrale afspraak over (zie [het plan](docs/plan.md)). Host je tool voorlopig waar het voor jou werkt, maar schrijf in de README waar het draait en onder wiens account. Dat is het belangrijkste.
 
+Maak je een website? Zet hem dan bij voorkeur op Cloudflare, gekoppeld aan je repo. Dan gaat elke wijziging op `main` vanzelf live. Hoe dat werkt, staat in [Je tool live zetten met Cloudflare](docs/cloudflare-hosting.md).
+
 ## Vragen
 
 Open een issue in deze repo of vraag het aan een org-eigenaar.
