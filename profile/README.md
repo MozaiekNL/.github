@@ -19,3 +19,4 @@ Lees eerst de [handleiding](https://github.com/MozaiekNL/.github/blob/main/CONTR
 2. De code staat vanaf dag één in deze org.
 3. Zet het blok [Over deze tool](https://github.com/MozaiekNL/.github/blob/main/docs/tool-readme-template.md) bovenaan je README.
 4. Minstens twee mensen hebben toegang.
+5. Een website? [Zet hem live met Cloudflare](https://github.com/MozaiekNL/.github/blob/main/docs/cloudflare-hosting.md), gekoppeld aan je repo.
