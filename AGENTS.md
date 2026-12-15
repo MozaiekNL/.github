@@ -10,7 +10,7 @@ Vrijwilligers bouwen tools voor kerk Mozaiek, maar die staan op privé-accounts.
 
 - **Eerst code en repo's, later accounts en hosting.** Centrale hosting betekent ook centraal toegangsbeheer, en dat is nu niet haalbaar. Bouwers mogen voorlopig hun eigen hosting gebruiken, mits de README zegt waar het draait en onder wiens account.
 - **De README's zijn het register.** Elke repo begint met het blok "Over deze tool" (`docs/tool-readme-template.md`). Daarnaast is er een tabel in `profile/README.md`. Geen spreadsheet en geen portal.
-- **Aanmelden gaat via een issue-formulier** (`ISSUE_TEMPLATE/nieuwe-tool.yml`).
+- **Aanmelden gaat via een issue-formulier** (`.github/ISSUE_TEMPLATE/nieuwe-tool.yml`).
 - **Twee org-eigenaren.** Wie dat worden, is nog open.
 - Wat met IT moet worden afgestemd (M365-accounts, subdomeinen, Cloudflare-account van de kerk, wachtwoordkluis, AVG), staat in `docs/vragen-voor-it.md`. Ewout coördineert IT en heeft het DNS van mozaiek.nl in beheer. Dat lossen we nu niet op.
 
